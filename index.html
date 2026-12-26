@@ -285,6 +285,7 @@
   .nav .theme{margin-left:-8px}
   @media(max-width:700px){.nav .wrap{gap:0 8px}.nav .theme{margin-left:0}}
   @media(max-width:345px){.nav .wrap{gap:0 5px;padding:0 14px}}
+  @media(max-width:389px){.bridge .moonrow{gap:12px}#moon,#swell{width:64px;height:64px}.kv{column-gap:10px}}
   @media(max-width:389px){.brand{font-size:.88rem}.nav .lang{min-width:40px;padding:0 8px}.nav .theme{padding:0}}
 </style>
 </head>
@@ -1544,6 +1545,9 @@ tick();setInterval(()=>{if(!document.hidden)tick()},1000);addEventListener('lang
   const b=$('langToggle'),lab=()=>b.setAttribute('aria-label',tr('Switch to English','Cambiar a español'));lab();
   b.addEventListener('click',()=>{root.lang=isEn()?'es':'en';try{localStorage.setItem('lang',root.lang)}catch(e){}lab();dispatchEvent(new Event('langchange'))});
 })();
+
+/* ================= Para quien abre la consola ================= */
+console.log('%c>>> GM = KB + BM - KG\n>>> GM > 0\nTrue%c\n\n'+tr('Seguimos a flote. Si has llegado hasta aquí, te gusta mirar cómo están hechas las cosas; a mí también.\nEsta página es un solo archivo, sin librerías: las escenas 3D son WebGL y la Luna se calcula en tu navegador.\nMás código: ','Still afloat. If you got this far, you like seeing how things are made; so do I.\nThis page is a single file with no libraries: the 3D scenes are WebGL and the Moon is computed in your browser.\nMore code: ')+'https://github.com/Dacongan',"font:14px/1.6 'IBM Plex Mono',monospace;color:#c1894a",'font:13px/1.6 sans-serif');
 </script>
 </body>
 </html>
